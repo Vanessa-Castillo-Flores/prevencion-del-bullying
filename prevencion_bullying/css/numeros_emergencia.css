@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&display=swap');
+* { box-sizing: border-box; }
+body { font-family: 'Arial', sans-serif; background-color: #F0ECE3; color: #3d353e; margin: 0; padding: 0; line-height: 1.6; }
+img { max-width: 100%; height: auto; }
+nav { background-color: #A68DAD; padding: 10px 15px; display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 8px; position: sticky; top: 0; z-index: 100; }
+.logo-nav { width: 38px !important; height: 38px !important; border-radius: 6px; background-color: #F0ECE3; padding: 2px; margin-right: 10px; object-fit: cover !important; }
+nav a { color: #3d353e; background-color: #F0ECE3; padding: 8px 14px; border-radius: 20px; display: inline-block; font-size: 14px; font-weight: bold; text-decoration: none; }
+nav a:hover { background-color: #DFD3C3; }
+nav a.activo { background: #6b4e73; color: white; }
+header { background-color: #C7B198; padding: 30px 20px; text-align: center; border-bottom: 5px solid #A68DAD; }
+.logo-principal-contenedor { display: flex; justify-content: center; margin-bottom: 15px; }
+.logo-principal { width: 160px !important; height: auto !important; max-width: 160px !important; border-radius: 12px; background-color: #F0ECE3; padding: 8px; border: 3px solid #A68DAD; display: block !important; margin: 0 auto !important; }
+header h1 { font-family: 'Playfair Display', Georgia, serif; color: #3a2a3f; margin-bottom: 8px; font-size: 38px; font-weight: 900; text-transform: uppercase; letter-spacing: 2px; line-height: 1.1; }
+header p { font-family: 'Playfair Display', Georgia, serif; font-size: 17px; font-weight: 700; color: #4a3250; }
+main { max-width: 850px; margin: 30px auto; padding: 0 20px; }
+section { background-color: #DFD3C3; border-radius: 10px; padding: 25px; margin-bottom: 25px; border-left: 6px solid #A68DAD; }
+h2 { color: #6b4e73; margin-top: 0; }
+a { color: #7d5787; font-weight: bold; text-decoration: none; }
+.contenedor-botones { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.btn-creativo { background: #A68DAD; color: white; padding: 12px 18px; border-radius: 25px; border: none; font-weight: bold; cursor: pointer; text-decoration: none; font-size: 14px; display: inline-block; text-align: center; }
+.btn-creativo.btn-secundario { background: #C7B198; }
+.btn-creativo.btn-emergencia { background: #8B3A6E; }
+.tarjeta-emergencia { background: white; border-radius: 12px; padding: 18px; margin: 14px 0; border-left: 6px solid #8B3A6E; text-align: center; }
+.tarjeta-emergencia h3 { color: #6b4e73; margin-top: 0; font-size: 20px; }
+.numero-grande { font-family: 'Playfair Display', Georgia, serif; font-size: 32px; font-weight: 900; color: #8B3A6E; display: block; margin: 8px 0; }
+.telefono { font-size: 24px; color: #6b4e73; font-weight: bold; }
+.btn-llamar { background: #8B3A6E; color: white; padding: 10px 20px; border-radius: 25px; text-decoration: none; font-weight: bold; display: inline-block; }
+.tarjeta-cbtis { background: white; border-radius: 12px; padding: 18px; margin: 14px 0; border-left: 6px solid #8B3A6E; text-align: center; }
+.tarjeta-cbtis p { margin: 8px 0; }
+.tarjeta-cbtis strong { color: #3a2a3f; }
+footer { background-color: #A68DAD; color: white; text-align: center; padding: 25px 20px; margin-top: 40px; }
+#btnSubir { position: fixed; bottom: 20px; right: 20px; background: #A68DAD; color: white; border: none; border-radius: 50%; width: 45px; height: 45px; font-size: 20px; cursor: pointer; display: none; z-index: 200; }
+
+/* CELULAR */
+@media (max-width: 600px) {
+  nav { padding: 8px; gap: 6px; }
+  nav a { font-size: 12px; padding: 7px 10px; flex: 1 1 40%; text-align: center; }
+  .logo-nav { margin-right: 0; }
+  header { padding: 20px 12px; }
+  .logo-principal { width: 120px !important; }
+  header h1 { font-size: 26px; letter-spacing: 1px; }
+  header p { font-size: 15px; }
+  main { margin: 18px auto; padding: 0 12px; }
+  section { padding: 18px 14px; margin-bottom: 16px; }
+  .tarjeta-emergencia, .tarjeta-cbtis { padding: 14px 12px; }
+  .numero-grande { font-size: 26px; }
+  .telefono { font-size: 20px; word-break: break-all; }
+  .contenedor-botones { flex-direction: column; }
+  .btn-creativo, .btn-llamar { width: 100%; padding: 14px; font-size: 15px; }
+  #btnSubir { bottom: 15px; right: 15px; width: 50px; height: 50px; }
+}
